@@ -1,0 +1,13 @@
+[project]
+name = "rocketsim"
+version = "0.1.0"
+description = "1D rocket flight simulator: thrust, drag, gravity, parachute descent"
+requires-python = ">=3.11"
+dependencies = ["numpy", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
