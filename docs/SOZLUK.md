@@ -16,6 +16,21 @@ Projede geçen terimler. Unuttuğunda buraya bak.
 | **Yakıt kütlesi** | propellant mass | Yanarak tükenen kütle. Roket yandıkça hafifler. |
 | **Boş kütle** | dry mass | Yakıt bittikten sonra kalan kütle. |
 
+## Fizik
+
+| Terim | Açılımı / İngilizcesi | Anlamı |
+|---|---|---|
+| **Newton'un 2. yasası** | F = m·a | İvme = toplam kuvvet / kütle. Simülatörün kalbi. |
+| **Sürükleme** | drag, D | Havanın harekete karşı direnci: `D = ½·ρ·v²·Cd·A`. Hızın karesiyle artar, her zaman harekete ters yöndedir. |
+| **Sürükleme katsayısı** | drag coefficient, Cd | Şeklin "aerodinamikliği". Düzgün bir roket ~0,45, paraşüt 1,5-2,2. |
+| **Cd·A** | drag area | Sürükleme katsayısı × kesit alanı. Sürüklemeyi belirleyen tek sayı; paraşüt açılınca ~80 kat büyür. |
+| **Denge hızı** | terminal velocity | Sürüklemenin ağırlığı tam dengelediği, düşen cismin daha fazla hızlanmadığı hız: `v = √(2·m·g / (ρ·Cd·A))`. |
+| **İtki/ağırlık oranı** | thrust-to-weight | Ortalama itki ÷ kalkış ağırlığı. Güvenli kalkış için genelde > 5. |
+| **Uçuş evresi** | flight phase | Yükseliş, sürüklenme paraşütü, ana paraşüt. Her evrede Cd·A farklı. |
+| **İki aşamalı kurtarma** | dual deployment | Tepe noktasında küçük sürüklenme (drogue) paraşütü, alçakta büyük ana paraşüt. |
+| **Hissedilen ivme** | specific force | İvmeölçerin okuduğu değer: yerçekimi hariç kuvvetler / kütle. Serbest düşüşte 0, rampada +1 g. |
+| **g** | | Yerçekimi ivmesi, 9,81 m/s². "11 g" = 11 × 9,81 m/s². |
+
 ## Atmosfer
 
 | Terim | Açılımı / İngilizcesi | Anlamı |
