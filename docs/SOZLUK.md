@@ -31,6 +31,16 @@ Projede geçen terimler. Unuttuğunda buraya bak.
 | **Hissedilen ivme** | specific force | İvmeölçerin okuduğu değer: yerçekimi hariç kuvvetler / kütle. Serbest düşüşte 0, rampada +1 g. |
 | **g** | | Yerçekimi ivmesi, 9,81 m/s². "11 g" = 11 × 9,81 m/s². |
 
+## Sayısal yöntemler
+
+| Terim | Açılımı / İngilizcesi | Anlamı |
+|---|---|---|
+| **RK4** | *Runge-Kutta, 4. derece* (Carl Runge ve Martin Kutta, ~1900) | Eğime adım başına 4 kez bakıp (başta, 2 kez ortada, sonda) 1-2-2-1 ağırlıklı ortalamasını alan çözücü. Adım yarıya inince hata 16 kat küçülür. |
+| **Euler yöntemi** | Euler method | En basit çözücü: eğime sadece adımın başında bakar. Adım yarıya inince hata ancak yarıya iner; hata zamanla birikir. |
+| **Adım boyu** | time step, dt | Simülasyonun bir adımda ilerlediği süre (bizde 0,01 s). Küçüldükçe sonuç doğrulaşır ama hesap uzar. |
+| **Yakınsama derecesi** | order of convergence | Adım küçüldükçe hatanın ne kadar hızlı azaldığı. 1. derece: 2 kat, 4. derece: 16 kat. |
+| **Diferansiyel denklem** | ODE | Bir şeyin değişim hızını tanımlayan denklem (ör. "hızın değişimi = ivme"). Simülasyon bunu adım adım çözer. |
+
 ## Atmosfer
 
 | Terim | Açılımı / İngilizcesi | Anlamı |
