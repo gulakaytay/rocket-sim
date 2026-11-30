@@ -1,6 +1,6 @@
 import pytest
 
-from rocketsim.atmosphere import air_density, atmosphere
+from rocketsim.atmosphere import air_density, atmosphere, speed_of_sound
 
 # Resmi ISA tablosu değerleri (irtifa [m], yoğunluk [kg/m³], basınç [Pa], sıcaklık [K])
 ISA_TABLE = [
@@ -28,3 +28,8 @@ def test_density_decreases_with_altitude():
 def test_rejects_altitudes_outside_troposphere(altitude):
     with pytest.raises(ValueError):
         atmosphere(altitude)
+
+
+@pytest.mark.parametrize("altitude, expected", [(0, 340.3), (11_000, 295.1)])
+def test_speed_of_sound(altitude, expected):
+    assert speed_of_sound(altitude) == pytest.approx(expected, abs=0.1)

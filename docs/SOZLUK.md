@@ -30,6 +30,12 @@ Projede geçen terimler. Unuttuğunda buraya bak.
 | **İki aşamalı kurtarma** | dual deployment | Tepe noktasında küçük sürüklenme (drogue) paraşütü, alçakta büyük ana paraşüt. |
 | **Hissedilen ivme** | specific force | İvmeölçerin okuduğu değer: yerçekimi hariç kuvvetler / kütle. Serbest düşüşte 0, rampada +1 g. |
 | **g** | | Yerçekimi ivmesi, 9,81 m/s². "11 g" = 11 × 9,81 m/s². |
+| **Tepe noktası** | apogee | Roketin ulaştığı en yüksek nokta; hızın artıdan eksiye geçtiği an. Sürüklenme paraşütü burada açılır. |
+| **Rampa çıkış hızı** | rail exit velocity | Roketin fırlatma rayını terk ettiği andaki hız. Kanatçıkların roketi düz tutabilmesi için genelde > 20-30 m/s istenir. |
+| **Yanma sonu** | burnout | Motorun itkisinin bittiği an. Sonrasında roket süzülerek (coast) tepe noktasına çıkar. |
+| **Mach sayısı** | Mach number | Hız ÷ ses hızı. Mach 1 = ses hızı (~340 m/s). Mach 0,8 üstünde hava sıkışmaya başlar, Cd belirgin artar. |
+| **Ses hızı** | speed of sound | `a = √(γ·R·T)`; yalnızca sıcaklığa bağlı. Soğuk havada daha düşük. |
+| **Olay tespiti** | event detection | Simülasyonda bir şeyin (tepe noktası, paraşüt irtifası) iki adım arasında gerçekleştiğini fark edip anını interpolasyonla bulmak. |
 
 ## Sayısal yöntemler
 

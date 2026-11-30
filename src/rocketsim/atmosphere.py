@@ -44,3 +44,11 @@ def atmosphere(altitude: float) -> AtmosphereState:
 def air_density(altitude: float) -> float:
     """Kısa yol: sadece yoğunluk [kg/m³]."""
     return atmosphere(altitude).density
+
+
+GAMMA_AIR = 1.4  # havanın özgül ısı oranı
+
+
+def speed_of_sound(altitude: float) -> float:
+    """Ses hızı [m/s]: yalnızca sıcaklığa bağlıdır, a = √(γ·R·T). Deniz seviyesinde ~340 m/s."""
+    return (GAMMA_AIR * R_AIR * atmosphere(altitude).temperature) ** 0.5
